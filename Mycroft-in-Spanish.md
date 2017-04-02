@@ -76,28 +76,18 @@ If it is not, choice a different word or edit es.dict file to add it.
 
 Edit the configuration file (mycroft.conf) with following changes (see below for a complete configuration file):
 
-`{`
-
-  `"lang": "es",`
-
-  `...`
-
-  `"listener": {`
-
-    `...`
-
-    `"wake_word": "vivienda",`
-
-    `"phonemes": "b i b i e n d a",`
-
-    `"threshold": 1e-10,`
-
-`    "standup_word": "vivienda",`
-
-    `"standup_phonemes": "b i b i e n d a",`
-
-    `"standup_threshold": 1e-10,`
-
+> {
+>   "lang": "es",
+> ...
+>   "listener": {
+> ...
+>     "wake_word": "vivienda",
+>     "phonemes": "b i b i e n d a",
+>     "threshold": 1e-10,
+>     "standup_word": "vivienda",
+>     "standup_phonemes": "b i b i e n d a",
+>     "standup_threshold": 1e-10,
+> ...
 
 # 2. Recognition of Spanish commands
 
