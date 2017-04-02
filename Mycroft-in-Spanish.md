@@ -4,9 +4,9 @@ Follow next steps to change Mycroft's language to Spanish
 
 # 1. Change wake-up word to Spanish
 
-Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". In order to change it to Spanish
-
 ## 1.1 Download pocketsphinx Spanish language model
+
+Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". It is need to add its support for Spanish.
 
 Download language model [es-20k.lm.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/Spanish/es-20k.lm.gz/download) from sourceforge cmusphinx project. 
 
