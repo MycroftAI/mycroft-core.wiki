@@ -64,7 +64,7 @@ at the end, you must have the following directory and softlink:
 
 Choice one wake-up word or phrase in Spanish and verify it is in the es.dict file of the language model. In it is better choice one single word with three or more phonemes. By example, check if "vivienda" word exists: 
 
-`> egrep '^vivienda ' /usr/share/pocketsphinx/model/es/es.dict`
+`egrep '^vivienda ' /usr/share/pocketsphinx/model/es/es.dict`
 
 `vivienda b i b i e n d a`
 
