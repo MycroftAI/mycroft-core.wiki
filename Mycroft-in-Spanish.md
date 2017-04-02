@@ -98,7 +98,7 @@ TODO
 Some changes in mycroft code are need. They has been submitted as pull request and mycroft team is working in its inclusion. If they are not yet present in the code you use, modify it manually:
 
 * i18n: create_wakeup_recognizer must be configurable ( see [here](https://github.com/MycroftAI/mycroft-core/pull/575))
-* i18n: language codes are not always two words (see [here](i18n: language codes are not always two words))
+* i18n: language codes are not always two words (see [here](https://github.com/MycroftAI/mycroft-core/pull/611))
 
 
 
