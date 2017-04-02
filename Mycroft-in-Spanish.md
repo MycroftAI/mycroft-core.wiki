@@ -17,16 +17,27 @@ Unpack it:
 Install it ("mv") in /usr/share/pocketsphinx/model/es. Check following files are created:
 
 `/usr/share/pocketsphinx/model/es`
+
 `/usr/share/pocketsphinx/model/es/es.dict`
+
 `/usr/share/pocketsphinx/model/es/es`
+
 `/usr/share/pocketsphinx/model/es/es/feat.params`
+
 `/usr/share/pocketsphinx/model/es/es/noisedict`
+
 `/usr/share/pocketsphinx/model/es/es/means`
+
 `/usr/share/pocketsphinx/model/es/es/mdef`
+
 `/usr/share/pocketsphinx/model/es/es/mixture_weights`
+
 `/usr/share/pocketsphinx/model/es/es/sendump`
+
 `/usr/share/pocketsphinx/model/es/es/transition_matrices`
+
 `/usr/share/pocketsphinx/model/es/es/variances`
+
 `/usr/share/pocketsphinx/model/es/es-20k.lm`
 
 
