@@ -72,7 +72,7 @@ Choice one wake-up word or phrase in Spanish and verify it is in the es.dict fil
 
 If it is not, choice a different word or edit es.dict file to add it.  
 
-## 1.4 configure mycroft to use Spanish and the select word/phrase
+## 1.4 configure mycroft to use Spanish and the selected word/phrase
 
 Edit the configuration file (mycroft.conf) with following changes (see below for a complete configuration file):
 
