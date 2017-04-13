@@ -98,7 +98,7 @@ Edit the configuration file (mycroft.conf) with following changes (see below for
     ...
 
 
-# 2. Select and configure an STT with Spanish support
+# 2. Select and configure an speech-to-text(STT) with Spanish support
 
 If the SST you are using supports Spanish, nothing special must be done. 
 
@@ -109,9 +109,9 @@ As an alternative, you can use Pocketsphinx running in the local machine. Add yo
        "producer": "pocketsphinx",
        "grammar": "lm"
 
-# 3. Change mycroft TTS to Spanish
+# 3. Change mycroft text-to-speech(TTS) to Spanish
 
-Select and configure one TTS engine that supports Spanish. By example, espeak has several spanish voices. Configuration is:
+Select and configure one TTS engine that supports Spanish. By example, "espeak" has several spanish voices. Configuration is:
 
     "tts": {
       "module": "espeak",
