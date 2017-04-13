@@ -104,22 +104,22 @@ If the SST you are using supports Spanish, nothing special must be done.
 
 As an alternative, you can use Pocketsphinx running in the local machine. Add your your config file the lines:
 
-   "listener": {
-     ...
-     "producer": "pocketsphinx",
-     "grammar": "jsgf"
+    "listener": {
+       ...
+       "producer": "pocketsphinx",
+       "grammar": "jsgf"
 
 # 3. Change mycroft TTS to Spanish
 
 Select and configure one TTS engine that supports Spanish. By example, espeak has several spanish voices. Configuration is:
 
-  "tts": {
-    "module": "espeak",
-    ...
-    "espeak": {
-      "lang": "es",
-      "voice": "m1"
-    }
+    "tts": {
+      "module": "espeak",
+      ...
+      "espeak": {
+        "lang": "es",
+        "voice": "m1"
+      }
  
 
 # 4. Mycroft patches need
