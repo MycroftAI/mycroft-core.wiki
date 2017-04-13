@@ -129,7 +129,7 @@ Some changes in mycroft code are need. They has been submitted as pull request a
 * i18n: create_wakeup_recognizer must be configurable ( see [here](https://github.com/MycroftAI/mycroft-core/pull/575))
 * i18n: language codes are not always two words (see [here](https://github.com/MycroftAI/mycroft-core/pull/611))
 * i18n: filter skill by supported language (see [here](https://github.com/MycroftAI/mycroft-core/pull/623))
-* improvement: i18n, spanish stt based on local pocketsphinx (see [here](https://github.com/MycroftAI/mycroft-core/pull/656))
+* i18n: spanish stt based on local pocketsphinx (see [here](https://github.com/MycroftAI/mycroft-core/pull/656))
 
 
 
