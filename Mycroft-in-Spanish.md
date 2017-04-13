@@ -53,18 +53,26 @@ and execute commands:
 
 `ln -s /usr/share/pocketsphinx/model/es/es es/hmm`
 
-at the end, you must have the following directory and softlink:
+`cp /usr/share/pocketsphinx/model/es/es.dict es/es.dict`
+
+`cp /usr/share/pocketsphinx/model/es/es-20k.lm es/es.lm`
+
+at the end, you must have the following directory, files and softlink:
 
 `_your_base_dir_/mycroft/client/speech/model/es`
 
 `_your_base_dir_mycroft/client/speech/model/es/hmm`
+
+`_your_base_dir_mycroft/client/speech/model/es/es.dict`
+
+`_your_base_dir_mycroft/client/speech/model/es/es.lm`
 
 
 ## 1.3 choice an Spanish wake-up word
 
 Choice one wake-up word or phrase in Spanish and verify it is in the es.dict file of the language model. In it is better choice one single word with three or more phonemes. By example, check if "vivienda" word exists: 
 
-`egrep '^vivienda ' /usr/share/pocketsphinx/model/es/es.dict`
+`egrep '^vivienda ' es.dict`
 
 `vivienda b i b i e n d a`
 
@@ -89,16 +97,39 @@ Edit the configuration file (mycroft.conf) with following changes (see below for
         "standup_threshold": 1e-10,
     ...
 
-# 2. Recognition of Spanish commands
 
-TODO
+# 2. Select and configure an STT with Spanish support
 
-# 3. Mycroft patches need
+If the SST you are using supports Spanish, nothing special must be done. 
+
+As an alternative, you can use Pocketsphinx running in the local machine. Add your your config file the lines:
+
+   "listener": {
+     ...
+     "producer": "pocketsphinx",
+     "grammar": "jsgf"
+
+# 3. Change mycroft TTS to Spanish
+
+Select and configure one TTS engine that supports Spanish. By example, espeak has several spanish voices. Configuration is:
+
+  "tts": {
+    "module": "espeak",
+    ...
+    "espeak": {
+      "lang": "es",
+      "voice": "m1"
+    }
+ 
+
+# 4. Mycroft patches need
 
 Some changes in mycroft code are need. They has been submitted as pull request and mycroft team is working in its inclusion. If they are not yet present in the code you use, modify it manually:
 
 * i18n: create_wakeup_recognizer must be configurable ( see [here](https://github.com/MycroftAI/mycroft-core/pull/575))
 * i18n: language codes are not always two words (see [here](https://github.com/MycroftAI/mycroft-core/pull/611))
+* i18n: filter skill by supported language (see [here](https://github.com/MycroftAI/mycroft-core/pull/623))
+* improvement: i18n, spanish stt based on local pocketsphinx (see [here](https://github.com/MycroftAI/mycroft-core/pull/656))
 
 
 
