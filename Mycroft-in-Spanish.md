@@ -107,7 +107,7 @@ As an alternative, you can use Pocketsphinx running in the local machine. Add yo
     "listener": {
        ...
        "producer": "pocketsphinx",
-       "grammar": "jsgf"
+       "grammar": "lm"
 
 # 3. Change mycroft TTS to Spanish
 
