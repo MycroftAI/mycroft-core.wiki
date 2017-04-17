@@ -1,8 +1,8 @@
 # Mycroft commands from Android or other RTP streams
 
-If you are interested in control mycroft from an Android or any other device able to stream RTP audio, following steps could be useful:
+If you are interested in control mycroft from an Android or any other device able to stream RTP audio, following steps could be useful.
 
-Following tests has been done with an Android phone and a Linux Mint computer host of mycroft software.
+Note: following tests has been done with an Android phone and a Linux Mint computer host of mycroft software.
 
 ## 1. Install and configure an RTP program in your device
 
