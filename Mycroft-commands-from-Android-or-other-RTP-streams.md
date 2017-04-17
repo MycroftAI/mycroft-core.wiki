@@ -4,7 +4,7 @@ If you are interested in control mycroft from an Android or any other device abl
 
 Note: following tests has been done with an Android phone and a Linux Mint computer host of mycroft software.
 
-## 1. Install and configure an RTP program in your device
+## 1. Install and configure a RTP program in your device
 
 App "rtpmic" has been installed from Google play.
 Configure the app with following data:
