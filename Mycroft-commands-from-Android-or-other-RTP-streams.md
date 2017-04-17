@@ -63,7 +63,7 @@ In case of problems, following command could be useful:
 
 a) check your audio output, play a wav file:
 
-     gst-launch-1.0 filesrc location=discovery.wav ! wavparse ! alsasink
+     gst-launch-1.0 filesrc location=some_wav_file.wav ! wavparse ! alsasink
 
 (change to `alsasink device=plughw:xx,0` with xx your speakers card number if necessary).
 
