@@ -49,7 +49,7 @@ c) Configure in mycroft.conf, section listener, item "device_index" to the integ
 
 a) In a terminal, execute command:
 
-gst-launch-1.0 -v udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! audioresample ! 'audio/x-raw, rate=(int)16000' ! alsasink device='hw:0,0,0'
+`gst-launch-1.0 -v udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! audioresample ! 'audio/x-raw, rate=(int)16000' ! alsasink device='hw:0,0,0'`
 
 to forward audio from port 5555 to alsa loopback device 0,0,0.
 
