@@ -6,7 +6,8 @@ Note: following tests has been done with an Android phone and a Linux Mint compu
 
 ## 1. Install and configure a RTP program in your device
 
-App "rtpmic" has been installed from Google play.
+App "rtpmic" ([see here](https://play.google.com/store/apps/details?id=com.rtpmic&hl=en)) has been installed from Google play (disclaimer: absolutely no relation with its authors).
+
 Configure the app with following data:
 * Target IP: the IP of the host where mycroft is running
 * Port: 5555
