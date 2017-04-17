@@ -57,8 +57,19 @@ to forward audio from port 5555 to alsa loopback device 0,0,0.
 b) start mycroft and it is done.
 
 
+## Trobleshooting.
 
+In case of problems, following command could be useful:
 
+a) check your audio output, play a wav file:
+
+     gst-launch-1.0 filesrc location=discovery.wav ! wavparse ! alsasink
+
+(change to `alsasink device=plughw:xx,0` with xx your speakers card number if necessary).
+
+b) check rtp incoming audio, forward rtp audio to your speakers:
+
+    gst-launch-1.0 udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! alsasink
 
 
 
