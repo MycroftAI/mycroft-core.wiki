@@ -14,17 +14,17 @@ Configure the app with following data:
 
 ## 2. Prepare your host computer
 
-a) Install snd_aloop module. You can use a temporary command as "modprobe snd-aloop" or create/modifyfile "/etc/modules-load.d/alsa.conf" adding a line "snd-aloop".
+a) Install "snd-aloop" module. You can use a temporary command as "modprobe snd-aloop" or create/modify file "/etc/modules-load.d/alsa.conf" adding a line "snd-aloop".
 
-b) Configure your iptables to accept incoming UDP at port 5555. A simple method, but only temporal solution for an specific test, is disable the firewall with command:
+b) Configure your iptables to accept incoming UDP at port 5555. A simple method, **but only temporal solution for an specific test**, is disable the firewall with command:
 
-iptables -F
-iptables -X
-iptables -P INPUT ACCEPT
+`iptables -F`
+`iptables -X`
+`iptables -P INPUT ACCEPT`
 
 c) install "gstreamer" software:
 
-apt install gstreamer1.0-tools
+`apt install gstreamer1.0-tools`
 
 ## 3. Configure mycroft input device:
 
@@ -32,15 +32,15 @@ a) "aplay -l" allows list of all audio inputs. Verify number for loopback "card"
 
 b) translate the device name to an integer device index to be used in mycroft config. The following python script show the list of device with its names and identifiers:
 
-import pyaudio
-p = pyaudio.PyAudio()
-info = p.get_host_api_info_by_index(0)
-numdevices = info.get('deviceCount')
-for i in range(0, numdevices):
-  di=p.get_device_info_by_host_api_device_index(0, i)
-  maxc=di.get('maxInputChannels')
-  if maxc  > 0:
-    print "Input Device id ", i, " - ", di.get('name'), ": rate=", di.get('defaultSampleRate'), "channels=", maxc
+`import pyaudio`
+`p = pyaudio.PyAudio()`
+`info = p.get_host_api_info_by_index(0)`
+`numdevices = info.get('deviceCount')`
+`for i in range(0, numdevices):`
+  `di=p.get_device_info_by_host_api_device_index(0, i)`
+  `maxc=di.get('maxInputChannels')`
+  `if maxc  > 0:`
+    `print "Input Device id ", i, " - ", di.get('name'), ": rate=", di.get('defaultSampleRate'), "channels=", max`c
 
 
 c) Configure in mycroft.conf, section listener, item "device_index" to the integer that identifies the audio device.
