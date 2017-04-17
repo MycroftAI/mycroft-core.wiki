@@ -48,7 +48,7 @@ c) Configure in mycroft.conf, section listener, item "device_index" to the integ
 
 ## 4. Run it
 
-a) In a terminal, execute command:
+a) In a terminal, execute command (and let it running, in background if you prefer):
 
 `gst-launch-1.0 -v udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! audioresample ! 'audio/x-raw, rate=(int)16000' ! alsasink device='hw:0,0,0'`
 
@@ -59,7 +59,7 @@ b) start mycroft and it is done.
 
 ## Trobleshooting.
 
-In case of problems, following command could be useful:
+In case of problems, following commands could be useful:
 
 a) check your audio output, play a wav file:
 
