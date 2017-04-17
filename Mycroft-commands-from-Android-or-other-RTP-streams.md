@@ -32,15 +32,15 @@ a) "aplay -l" allows list of all audio inputs. Verify number for loopback "card"
 
 b) translate the device name to an integer device index to be used in mycroft config. The following python script show the list of device with its names and identifiers:
 
-`import pyaudio`
-`p = pyaudio.PyAudio()`
-`info = p.get_host_api_info_by_index(0)`
-`numdevices = info.get('deviceCount')`
-`for i in range(0, numdevices):`
-  `di=p.get_device_info_by_host_api_device_index(0, i)`
-  `maxc=di.get('maxInputChannels')`
-  `if maxc  > 0:`
-    `print "Input Device id ", i, " - ", di.get('name'), ": rate=", di.get('defaultSampleRate'), "channels=", max`c
+> `import pyaudio`
+> `p = pyaudio.PyAudio()`
+> `info = p.get_host_api_info_by_index(0)`
+> `numdevices = info.get('deviceCount')`
+> `for i in range(0, numdevices):`
+>   `di=p.get_device_info_by_host_api_device_index(0, i)`
+>   `maxc=di.get('maxInputChannels')`
+>   `if maxc  > 0:`
+>     `print "Input Device id ", i, " - ", di.get('name'), ": rate=", di.get('defaultSampleRate'), "channels=", max`c
 
 
 c) Configure in mycroft.conf, section listener, item "device_index" to the integer that identifies the audio device.
