@@ -8,9 +8,9 @@ Note: following tests has been done with an Android phone and a Linux Mint compu
 
 App "rtpmic" has been installed from Google play.
 Configure the app with following data:
-Target IP: the IP of the host where mycroft is runnig
-Port: 5555
-Media protocol: G.711u
+* Target IP: the IP of the host where mycroft is running
+* Port: 5555
+* Media protocol: G.711u
 
 ## 2. Prepare your host computer
 
