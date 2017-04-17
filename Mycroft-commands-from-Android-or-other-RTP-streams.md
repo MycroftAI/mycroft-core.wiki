@@ -45,7 +45,7 @@ b) translate the device name to an integer device index to be used in mycroft co
 
 c) Configure in mycroft.conf, section listener, item "device_index" to the integer that identifies the audio device.
 
-4. Run it
+## 4. Run it
 
 a) In a terminal, execute command:
 
