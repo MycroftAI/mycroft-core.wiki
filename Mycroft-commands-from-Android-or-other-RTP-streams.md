@@ -75,6 +75,13 @@ b) check rtp incoming audio, forward rtp audio to your speakers:
 
     gst-launch-1.0 udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! alsasink
 
+c) command
+
+    tcpdump -i any "port 5555" 
+
+must show an udp package each 20 ms (aprox.). If not, check your phone configuration.
+
+
 ## Next to do
 
 Allow multiple audio sources in mycroft. On going ...
