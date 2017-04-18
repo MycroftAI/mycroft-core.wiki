@@ -15,7 +15,11 @@ Configure the app with following data:
 
 ## 2. Prepare your host computer
 
-a) Install "snd-aloop" module. You can use a temporary command as "modprobe snd-aloop" or create/modify file "/etc/modules-load.d/alsa.conf" adding a line "snd-aloop".
+a) Install "snd-aloop" module. You can use a temporary command as "modprobe snd-aloop" or create/modify system configuration file with:
+
+    echo 'snd-aloop' >> /etc/modules-load.d/alsa.conf
+
+(restart is need if configuration file is changed)
 
 b) Configure your iptables to accept incoming UDP at port 5555. A simple method, **but only temporal solution for an specific test**, is disable the firewall with command:
 
