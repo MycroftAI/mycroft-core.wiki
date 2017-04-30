@@ -21,11 +21,9 @@ a) Install "snd-aloop" module. You can use a temporary command as "modprobe snd-
 
 (restart is need if configuration file is changed)
 
-b) Configure your iptables to accept incoming UDP at port 5555. A simple method, **but only temporal solution for an specific test**, is disable the firewall with command:
+b) Configure your iptables to accept incoming UDP at port 5555. This configuration is very specific and, as all security related issues, must be done with care. A typical way to open this path is with command:
 
-    iptables -F
-    iptables -X
-    iptables -P INPUT ACCEPT
+   sudo iptables -A INPUT -p udp --dport 5555 -j ACCEPT
 
 c) install "gstreamer" software:
 
@@ -54,9 +52,9 @@ c) Configure in mycroft.conf, section listener, item "device_index" to the integ
 
 a) In a terminal, execute command (and let it running, in background if you prefer):
 
-`gst-launch-1.0 -v udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! audioresample ! 'audio/x-raw, rate=(int)16000' ! alsasink device='hw:0,0,0'`
+`gst-launch-1.0 udpsrc port=5555 caps="application/x-rtp,media=audio"  ! rtppcmudepay ! mulawdec ! audioconvert ! audioresample ! 'audio/x-raw, rate=16000, channels=1, format=S16LE' ! alsasink device='hw:0,0'`
 
-to forward audio from port 5555 to alsa loopback device 0,0,0.
+to forward audio from port 5555 to alsa loopback devices (hw:0,0 - hw:0,1).
 
 b) start mycroft and it is done.
 
