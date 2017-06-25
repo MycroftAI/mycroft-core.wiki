@@ -1,0 +1,73 @@
+# **(page under construction)**
+
+Follow next steps to change Mycroft's language to French
+
+# 1. Change wake-up word to French
+
+## 1.1 Download the generic French dictionary and the French acoustic model trained with latest sphinxtrain.
+
+Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". It is need to add its support for French.
+
+Create the folder for pocketsphinx files:
+` mkdir -p /usr/share/pocketsphinx/model/fr/fr`
+
+### 1.1.1 Install the dictionary
+
+Download the dictionary [fr.dict](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr.dict/download) from sourceforge cmusphinx project. 
+
+Copy the file in the folder
+`mv fr.dict /usr/share/pocketsphinx/model/fr`
+
+### 1.1.2 Install the acoustic model
+
+Download acoustic model [cmusphinx-fr-ptm-5.2.tar.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/cmusphinx-fr-ptm-5.2.tar.gz/download) from sourceforge cmusphinx project. 
+
+Unpack it in a temporary folder : 
+`tar -xzf cmusphinx-fr-ptm-5.2.tar.gz`
+
+Copy the files in the folder
+`cd cmusphinx-fr-ptm-5.2;mv * /usr/share/pocketsphinx/model/fr/fr;cd ..`
+
+## 1.1.3 Download pocketsphinx French language model
+
+Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". It is need to add its support for French.
+
+Download language model [fr-small.lm.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr-small.lm.gz/download) from sourceforge cmusphinx project. 
+
+Unpack it: 
+
+`tar -xzf fr-small.lm.gz`
+
+Install it in /usr/share/pocketsphinx/model/fr:
+`mv * fr-small.lm /usr/share/pocketsphinx/model/fr` 
+
+## 1.1.4 Verify the installed files 
+
+Check following files are created:
+
+`/usr/share/pocketsphinx/model/fr`
+
+`/usr/share/pocketsphinx/model/fr/fr.dict`
+
+`/usr/share/pocketsphinx/model/fr/fr`
+
+`/usr/share/pocketsphinx/model/fr/fr/feat.params`
+
+`/usr/share/pocketsphinx/model/fr/fr/mdef`
+
+`/usr/share/pocketsphinx/model/fr/fr/means`
+
+`/usr/share/pocketsphinx/model/fr/fr/mixture_weights`
+
+`/usr/share/pocketsphinx/model/fr/fr/noisedict`
+
+`/usr/share/pocketsphinx/model/es/es/sendump`
+
+`/usr/share/pocketsphinx/model/fr/fr/transition_matrices`
+
+`/usr/share/pocketsphinx/model/fr/fr/variances`
+
+`/usr/share/pocketsphinx/model/fr/fr-small.lm`
+
+
+TO BE CONTINUED ....
