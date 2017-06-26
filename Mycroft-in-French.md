@@ -141,5 +141,17 @@ Edit the configuration file (_your_base_dir_mycroft/configuration/mycroft.conf) 
         "standup_threshold": 1e-10,
     ...
  
+# 2. Select and configure an speech-to-text(STT) with French support
+
+If the SST you are using supports French, nothing special must be done. 
+
+As an alternative, you can use Pocketsphinx running in the local machine. Add your your config file the lines:
+
+    "listener": {
+       ...
+       "producer": "pocketsphinx",
+       "grammar": "lm"
+       ...
+       },
 
 TO BE CONTINUED ....
