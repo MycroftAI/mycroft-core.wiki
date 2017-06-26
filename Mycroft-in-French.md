@@ -154,4 +154,16 @@ As an alternative, you can use Pocketsphinx running in the local machine. Add yo
        ...
        },
 
+# 3. Change mycroft text-to-speech(TTS) to French
+
+Select and configure one TTS engine that supports French. By example, "espeak" has several french voices. Configuration is:
+
+    "tts": {
+      "module": "espeak",
+      ...
+      "espeak": {
+        "lang": "fr",
+        "voice": "m1"
+      }
+
 TO BE CONTINUED ....
