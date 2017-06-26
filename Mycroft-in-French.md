@@ -112,4 +112,16 @@ at the end, you must have the following directory, files and softlink:
 
 `_your_base_dir_mycroft/client/speech/model/fr/fr.lm`
 
+## 1.3 choice a French wake-up word
+
+Choice one wake-up word or phrase in French and verify that it is in the fr.dict file of the language model. It is a better choice to choose one single word with three or more phonemes. By example, check if "salutations" word exists: 
+
+`egrep '^salutations ' fr.dict`
+
+`salutations ss aa ll uu tt aa ss yy on`
+
+(note regex starts by ^ and ends in space)
+
+If it is not, choose a different word or edit the fr.dict file to add it. 
+
 TO BE CONTINUED ....
