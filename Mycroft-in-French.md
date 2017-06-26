@@ -122,6 +122,24 @@ Choice one wake-up word or phrase in French and verify that it is in the fr.dict
 
 (note regex starts by ^ and ends in space)
 
-If it is not, choose a different word or edit the fr.dict file to add it. 
+If it is not, choose a different word or edit the fr.dict file to add it.
+
+## 1.4 configure mycroft to use French and the selected word/phrase
+
+Edit the configuration file (_your_base_dir_mycroft/configuration/mycroft.conf) with following changes (see below for a complete configuration file):
+
+    {
+      "lang": "fr",
+    ...
+      "listener": {
+    ...
+        "wake_word": "salutations",
+        "phonemes": "ss aa ll uu tt aa ss yy on",
+        "threshold": 1e-10,
+        "standup_word": "salutations",
+        "standup_phonemes": "ss aa ll uu tt aa ss yy on",
+        "standup_threshold": 1e-10,
+    ...
+ 
 
 TO BE CONTINUED ....
