@@ -14,15 +14,19 @@ Create the folder for pocketsphinx files:
 
 ### 1.1.1 Install the dictionary
 
-Download the dictionary [fr.dict](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr.dict/download) from sourceforge cmusphinx project. 
+Download the dictionary [fr.dict](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr.dict/download) from sourceforge cmusphinx project:
+
+`wget https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr.dict/download -O fr.dict`
 
 Copy the file in the folder:
 
-`mv fr.dict /usr/share/pocketsphinx/model/fr`
+`cp fr.dict /usr/share/pocketsphinx/model/fr`
 
 ### 1.1.2 Install the acoustic model
 
-Download acoustic model [cmusphinx-fr-ptm-5.2.tar.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/cmusphinx-fr-ptm-5.2.tar.gz/download) from sourceforge cmusphinx project. 
+Download acoustic model [cmusphinx-fr-ptm-5.2.tar.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/cmusphinx-fr-ptm-5.2.tar.gz/download) from sourceforge cmusphinx project:
+
+`wget https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/cmusphinx-fr-ptm-5.2.tar.gz/download -O cmusphinx-fr-ptm-5.2.tar.gz` 
 
 Unpack it in a temporary folder: 
 
@@ -30,19 +34,24 @@ Unpack it in a temporary folder:
 
 Copy the files in the folder:
 
-`cd cmusphinx-fr-ptm-5.2;mv * /usr/share/pocketsphinx/model/fr/fr;cd ..`
+`cd cmusphinx-fr-ptm-5.2`
+`cp * /usr/share/pocketsphinx/model/fr/fr`
+`cd ..`
 
 ## 1.1.3 Download pocketsphinx French language model
 
 Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". It is need to add its support for French.
 
-Download language model [fr-small.lm.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr-small.lm.gz/download) from sourceforge cmusphinx project. 
+Download language model [fr-small.lm.gz](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr-small.lm.gz/download) from sourceforge cmusphinx project:
+
+`wget https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/French/fr-small.lm.gz/download -O fr-small.lm.gz`
 
 Unpack it: 
 
-`tar -xzf fr-small.lm.gz`
+`gzip -d fr-small.lm.gz
 
 Install it in /usr/share/pocketsphinx/model/fr:
+
 `mv fr-small.lm /usr/share/pocketsphinx/model/fr` 
 
 ## 1.1.4 Verify the installed files 
@@ -66,6 +75,8 @@ Check following files are created:
 `/usr/share/pocketsphinx/model/fr/fr/mixture_weights`
 
 `/usr/share/pocketsphinx/model/fr/fr/noisedict`
+
+`/usr/share/pocketsphinx/model/fr/fr/README`
 
 `/usr/share/pocketsphinx/model/es/es/sendump`
 
