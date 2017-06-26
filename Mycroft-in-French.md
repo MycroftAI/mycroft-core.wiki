@@ -84,4 +84,32 @@ Check following files are created:
 
 `/usr/share/pocketsphinx/model/fr/fr/variances`
 
+## 1.2 install language in mycroft directories.
+
+Navigate to mycroft language model directory (where there is only an en-us folder for American English)
+
+`cd _your_base_dir_/mycroft/client/speech/model`
+
+and execute commands:
+
+`mkdir fr`
+
+`ln -s /usr/share/pocketsphinx/model/fr/fr fr/hmm`
+
+`ln -s /usr/share/pocketsphinx/model/fr/fr-small.lm fr/fr.lm`
+
+`cp /usr/share/pocketsphinx/model/fr/fr.dict fr/fr.dict`
+
+(note: last "cp" command could be replaced by related "ln" command if you prefer save disk space. However, addition of word to fr.dict is something usual, keep original file unchanged and work with a copy is practical).
+
+at the end, you must have the following directory, files and softlink:
+
+`_your_base_dir_/mycroft/client/speech/model/fr`
+
+`_your_base_dir_mycroft/client/speech/model/fr/hmm`
+
+`_your_base_dir_mycroft/client/speech/model/fr/fr.dict`
+
+`_your_base_dir_mycroft/client/speech/model/fr/fr.lm`
+
 TO BE CONTINUED ....
