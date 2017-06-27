@@ -168,12 +168,14 @@ Select and configure one TTS engine that supports French. By example, "espeak" h
 
 # 4. Mycroft patches required
 
-Some changes in mycroft code are need. They has been submitted as pull request and mycroft team is working in its inclusion. If they are not yet present in the code you use, modify it manually:
+This part come from https://github.com/MycroftAI/mycroft-core/wiki/Mycroft-in-Spanish 
+
+Some changes in mycroft source code are required. They has been submitted as pull request and mycroft team is working in its inclusion. If they are not yet present in the code you use, modify it manually:
 
 * i18n: create_wakeup_recognizer must be configurable ( see [here](https://github.com/MycroftAI/mycroft-core/pull/575)) MERGE DONE, date : 20/03/2017
 * i18n: language codes are not always two words (see [here](https://github.com/MycroftAI/mycroft-core/pull/611)) MERGE DONE, date 20/05/2017 
-* i18n: spanish stt based on local pocketsphinx (see [here](https://github.com/MycroftAI/mycroft-core/pull/656)) PENDING MERGE 
+* i18n: spanish stt based on local pocketsphinx (see [here](https://github.com/MycroftAI/mycroft-core/pull/656)) CLOSED with comment "Please rebase" (to redo) and no commit in git repo, date 20/05/2017
 
 This (optional) improvement allows to filter skills not prepared for Spanish:
 
-* i18n: filter skill by supported language (see [here](https://github.com/MycroftAI/mycroft-core/pull/623)) PENDING MERGE 
+* i18n: filter skill by supported language (see [here](https://github.com/MycroftAI/mycroft-core/pull/623)) CLOSED with no comment and no commit in git repo, date 21/05/2017 
