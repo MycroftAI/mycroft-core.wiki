@@ -101,6 +101,18 @@ Edit the configuration file (mycroft.conf) with following changes (see below for
         "standup_threshold": 1e-10,
     ...
 
+## 1.5 disable remote configuration
+
+Previous changes are lost if remote configuration is enabled. Edit mycroft.conf to disable it:
+
+    ...
+      "server": {
+         ...
+         "update": false,
+         ...
+       },
+    ...
+
 
 # 2. Select and configure an speech-to-text(STT) with Spanish support
 
