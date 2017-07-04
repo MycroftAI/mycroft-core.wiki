@@ -1,6 +1,6 @@
- (page under construction)
+**(page under construction)**
 
-Follow next steps to change Mycroft's language to Spanish/German
+# Follow next steps to change Mycroft's language to Spanish/German
 
 Pocketsphinx is the subsystem used to recognize the wake-up word, default is English "Hi, Mycroft". It is need to add its support for other languages.
 
