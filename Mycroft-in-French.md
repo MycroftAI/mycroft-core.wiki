@@ -88,7 +88,7 @@ Check following files are created:
 
 Navigate to mycroft language model directory (where there is only an en-us folder for American English)
 
-`cd _your_base_dir_/mycroft/client/speech/model`
+`cd _your_base_dir_/mycroft/client/speech/recognizer/model`
 
 and execute commands:
 
@@ -104,13 +104,13 @@ and execute commands:
 
 at the end, you must have the following directory, files and softlink:
 
-`_your_base_dir_/mycroft/client/speech/model/fr`
+`_your_base_dir_/mycroft/client/speech/recognizer/model/fr`
 
-`_your_base_dir_mycroft/client/speech/model/fr/hmm`
+`_your_base_dir_mycroft/client/speech/recognizer/model/fr/hmm`
 
-`_your_base_dir_mycroft/client/speech/model/fr/fr.dict`
+`_your_base_dir_mycroft/client/speech/recognizer/model/fr/fr.dict`
 
-`_your_base_dir_mycroft/client/speech/model/fr/fr.lm`
+`_your_base_dir_mycroft/client/speech/recognizer/model/fr/fr.lm`
 
 ## 1.3 choose a French wake-up word
 
@@ -126,7 +126,7 @@ If it is not, choose a different word or edit the fr.dict file to add it.
 
 ## 1.4 configure mycroft to use French and the selected word/phrase
 
-Edit the configuration file (_your_base_dir_mycroft/configuration/mycroft.conf) with following changes (see below for a complete configuration file):
+Edit the configuration file (_your_base_dir_mycroft/mycroft/configuration/mycroft.conf) with following changes (see below for a complete configuration file):
 
     {
       "lang": "fr",
