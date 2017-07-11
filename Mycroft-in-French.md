@@ -10,7 +10,7 @@ Pocketsphinx is the subsystem used to recognize the wake-up word, default is Eng
 
 Create the folder for pocketsphinx files:
 
-`mkdir -p /usr/share/pocketsphinx/model/fr/fr`
+`mkdir -p /usr/local/share/pocketsphinx/model/fr/fr`
 
 ### 1.1.1 Install the dictionary
 
@@ -20,7 +20,7 @@ Download the dictionary [fr.dict](https://sourceforge.net/projects/cmusphinx/fil
 
 Copy the file in the folder:
 
-`cp fr.dict /usr/share/pocketsphinx/model/fr`
+`cp fr.dict /usr/local/share/pocketsphinx/model/fr`
 
 ### 1.1.2 Install the acoustic model
 
@@ -35,7 +35,7 @@ Unpack it in a temporary folder:
 Copy the files in the folder:
 
 `cd cmusphinx-fr-ptm-5.2`
-`cp * /usr/share/pocketsphinx/model/fr/fr`
+`cp * /usr/local/share/pocketsphinx/model/fr/fr`
 `cd ..`
 
 ## 1.1.3 Download pocketsphinx French language model
@@ -50,39 +50,39 @@ Unpack it:
 
 `gzip -d fr-small.lm.gz
 
-Install it in /usr/share/pocketsphinx/model/fr:
+Install it in /usr/local/share/pocketsphinx/model/fr:
 
-`mv fr-small.lm /usr/share/pocketsphinx/model/fr` 
+`mv fr-small.lm /usr/local/share/pocketsphinx/model/fr` 
 
 ## 1.1.4 Verify the installed files 
 
 Check following files are created:
 
-`/usr/share/pocketsphinx/model/fr`
+`/usr/local/share/pocketsphinx/model/fr`
 
-`/usr/share/pocketsphinx/model/fr/fr.dict`
+`/usr/local/share/pocketsphinx/model/fr/fr.dict`
 
-`/usr/share/pocketsphinx/model/fr/fr-small.lm`
+`/usr/local/share/pocketsphinx/model/fr/fr-small.lm`
 
-`/usr/share/pocketsphinx/model/fr/fr`
+`/usr/local/share/pocketsphinx/model/fr/fr`
 
-`/usr/share/pocketsphinx/model/fr/fr/feat.params`
+`/usr/local/share/pocketsphinx/model/fr/fr/feat.params`
 
-`/usr/share/pocketsphinx/model/fr/fr/mdef`
+`/usr/local/share/pocketsphinx/model/fr/fr/mdef`
 
-`/usr/share/pocketsphinx/model/fr/fr/means`
+`/usr/local/share/pocketsphinx/model/fr/fr/means`
 
-`/usr/share/pocketsphinx/model/fr/fr/mixture_weights`
+`/usr/local/share/pocketsphinx/model/fr/fr/mixture_weights`
 
-`/usr/share/pocketsphinx/model/fr/fr/noisedict`
+`/usr/local/share/pocketsphinx/model/fr/fr/noisedict`
 
-`/usr/share/pocketsphinx/model/fr/fr/README`
+`/usr/local/share/pocketsphinx/model/fr/fr/README`
 
-`/usr/share/pocketsphinx/model/es/es/sendump`
+`/usr/local/share/pocketsphinx/model/es/es/sendump`
 
-`/usr/share/pocketsphinx/model/fr/fr/transition_matrices`
+`/usr/local/share/pocketsphinx/model/fr/fr/transition_matrices`
 
-`/usr/share/pocketsphinx/model/fr/fr/variances`
+`/usr/local/share/pocketsphinx/model/fr/fr/variances`
 
 ## 1.2 install language in mycroft directories.
 
@@ -94,11 +94,11 @@ and execute commands:
 
 `mkdir fr`
 
-`ln -s /usr/share/pocketsphinx/model/fr/fr fr/hmm`
+`ln -s /usr/local/share/pocketsphinx/model/fr/fr fr/hmm`
 
-`ln -s /usr/share/pocketsphinx/model/fr/fr-small.lm fr/fr.lm`
+`ln -s /usr/local/share/pocketsphinx/model/fr/fr-small.lm fr/fr.lm`
 
-`cp /usr/share/pocketsphinx/model/fr/fr.dict fr/fr.dict`
+`cp /usr/local/share/pocketsphinx/model/fr/fr.dict fr/fr.dict`
 
 (note: last "cp" command could be replaced by related "ln" command if you prefer save disk space. However, addition of word to fr.dict is something usual, keep original file unchanged and work with a copy is practical).
 
