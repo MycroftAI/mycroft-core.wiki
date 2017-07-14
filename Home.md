@@ -1,4 +1,4 @@
-<h1><img src="https://mycroft.ai/wp-content/uploads/2017/06/Mycroft-Favicon.png" alt="mycroft-core logo" height="50" align='center'> Project Wiki</h1>
+<h1><img src="https://mycroft.ai/wp-content/uploads/2017/06/Mycroft_Mattermost.png" alt="mycroft-core logo" height="50" align='center'> Project Wiki</h1>
 
 This wiki is for coordinating work on the core Mycroft framework.  Here you will find info on specific features and enhancements that would benefit the system as well as the history of the project.
 
