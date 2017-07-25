@@ -19,7 +19,7 @@ Listed here are tasks that could benefit the core Mycroft system.  Not all of th
 * [Handle simple local commands (“Stop”, “Pause”)](TASK-WuW_SimpleCommands)
 
 ### Text to Speech Support
-* [Phrase caching](TASK-TTS_Caching)
+* [~~Phrase caching~~](TASK-TTS_Caching)
 * [In-memory Mimic wrapper (PyMimic)](TASK-TTS_Pymimic)
 * [Web fallback](TASK-TTS_WebMimic)
  
@@ -38,8 +38,8 @@ API enhancements are roughly categorized here:
 ###### General
 * [Break intent handling into two stages: parsing with confidence levels; and performing action](TASK-Intent_Overhaul)
 * [Securing the framework: data isolation and preventing malicious activity](TASK-Skill_Security)
-* [Time and Date parser/formatter](TASK-Date_Helpers)
-* [Number parser/formatter](TASK-Number_Helpers)
+* [~~Time and Date parser~~/formatter](TASK-Date_Helpers)
+* [~~Number parser/formatter~~](TASK-Number_Helpers)
 * [Location parser](TASK-Location_Helpers)
 * [GPIO access and notifications](TASK-GPIO_Access)
 * [Timed callbacks](TASK-Time_Callbacks)
@@ -54,7 +54,7 @@ API enhancements are roughly categorized here:
 ### Wifi Setup
 * [Extract to allow stand-alone system](TASK-Wifi_Standalone)
 * [Add support for forgetting networks](TASK-Wifi_Forgetting)
-* [Add "show password" functionality](TASK-Wifi_Show_Password)
+* [~~Add "show password" functionality~~](TASK-Wifi_Show_Password)
 
 # History
 [Legacy Shout Outs](Legacy-Repo-Shout-Outs)
