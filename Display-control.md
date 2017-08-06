@@ -26,3 +26,11 @@ The easiest way to then draw something is to create a png-image with a maximum w
 Example images: ![A note symbol](https://akeiexil.files.wordpress.com/2017/08/note1.png)
 
 If for some reason you don't want to convert png's at runtime (for example when creating simple animations) [this short python script](https://gist.github.com/forslund/9d8805fd7adb9e74ec3ea321e1676a21) can be useful to convert png's to strings compatible with the `img_code` of `self.enclosure.mouth_display()`.
+
+When skill is done with the display it is good form to reset the enclosure to the default state using 
+
+```python
+        self.enclosure.reset()
+```
+
+This will clear the screen and set blink Mycroft's eyes once.
