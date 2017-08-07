@@ -7,6 +7,18 @@ The Mark-1 Mouth and eyes can be controlled by skills using the `self.enclosure`
 
 # Drawing to the mouth display
 
+# Text
+
+Text can be sent to the display using the `mouth_text()` method of the enclosure object.
+
+```python
+        self.enclosure.mouth_text('The meaning of life, the universe and everything is 42')
+```
+
+This method will scroll the text if it's too long to fit on the display.
+
+## Images
+
 To draw an image to the mouth display, the screen should first be cleared from the previous image.
 
 ```python
