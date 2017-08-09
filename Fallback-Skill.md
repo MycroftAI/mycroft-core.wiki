@@ -71,3 +71,7 @@ And as with a normal skill the function `create_skill()` needs to be in the file
 def create_skill():
     return MeaningFallback()
 ```
+
+
+
+The above example can be found [here](https://github.com/forslund/fallback-meaning)
