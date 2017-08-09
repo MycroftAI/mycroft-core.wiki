@@ -19,7 +19,7 @@ class MeaningFallback(FallbackSkill):
         meaning of life, the universe and everything.
     """
     def __init__(self):
-        super(MeaningFallback, self).__init__(self, name='My Fallback Skill)
+        super(MeaningFallback, self).__init__(name='My Fallback Skill)
         # Add your own initialization code here
 ```
 
