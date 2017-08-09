@@ -28,7 +28,7 @@ Register the handler with the fallback system (*Note*: a Fallback skill can regi
 ```python
     def initialize(self):
          """
-             Registers the fallback skill
+             Registers the fallback handler
          """
          self.register_fallback(self.handle_fallback, 10)
          # Any other initialize code you like can be placed here
