@@ -1,4 +1,4 @@
-A Fallback skill is a skill that will be called if no intent is matched to the user input. Previously Wolfram Alpha has been the only fallback skill finding answers for general queries. Recently a system for multiple fallback skills has been added.
+A Fallback skill is a skill that will be called if no intent is matched to the user input. Previously Wolfram Alpha has been the only fallback skill finding answers for general queries. Recently a system for multiple fallback skills was [added](https://github.com/MycroftAI/mycroft-core/pull/938).
 
 The fallback skills all have a priority and will be checked in order from low priority value to high priority value. if a fallback skill can handle the user input it will create a responsee and return `True`. After this no other fallback skills are tried. This means the priority for fallbacks that can handle a *broad* range of queries should be *high* (80-100) and fallbacks that only responds to a very specific range of queries should be higher (20-80). The more specific the lower the priority value.
 
