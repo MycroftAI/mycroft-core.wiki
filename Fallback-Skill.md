@@ -38,10 +38,10 @@ Implement the fallback handler (the method that will be called to potentially ha
 
 ```python
     def handle_fallback(self, message):
-    """
-        Answers question about the meaning of life, the universe
-        and everything.
-    """
+        """
+            Answers question about the meaning of life, the universe
+            and everything.
+        """
         utterance = message.data.get("utterance")
         if 'what' in utterance \
             and 'meaning' in utterance \
@@ -58,6 +58,9 @@ Finally the skill creator must make sure the skill handler is removed when the s
 
 ```python
     def shutdown(self):
+        """
+            Remove this skill from list of fallback skills.
+        """
         self.remove_fallback(self.handle_fallback)
         super(MeaningFallback, self).shutdown()
 ```
