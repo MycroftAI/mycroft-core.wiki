@@ -23,7 +23,7 @@ class MeaningFallback(FallbackSkill):
         # Add your own initialization code here
 ```
 
-Register the skill with the fallback system
+Register the handler with the fallback system (*Note*: a Fallback skill can register any number of fallback handlers)
 
 ```python
     def initialize(self):
