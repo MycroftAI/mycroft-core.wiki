@@ -34,7 +34,7 @@ Register the skill with the fallback system
          # Any other initialize code you like can be placed here
 ```
 
-Implement the fallback handler (the method that will be called to potentially handle the utterance). The method shall return True if the utterance was handled and False if it was not.
+Implement the fallback handler (the method that will be called to potentially handle the utterance). The method implements logic to determine if the utterance can be handled and shall output speech if can handle the query. It shall return `True` if the utterance was handled and `False` if it was not.
 
 ```python
     def handle_fallback(self, message):
