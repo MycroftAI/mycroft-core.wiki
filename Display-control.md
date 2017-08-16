@@ -25,14 +25,14 @@ To draw an image to the mouth display, the screen should first be cleared from t
         self.enclosure.mouth_display(img_code="HIAAAAAAAAAAAAAA", refresh=False)
         self.enclosure.mouth_display(img_code="HIAAAAAAAAAAAAAA", x=24, refresh=False)
 ```
-_Copied from the skill-date-time, looks a bit wierd but I don't know_
+_Copied from the skill-date-time_
 
 The code above clears the image by sending a string consisting of `HI` wich stands for a Width of 7 and a height of 8 and each A stands for a segment of 4 pixels in the off state. (The pixel values are binary encoded with `A = 0`, `B = 1`, `C = 2` etc.)
 
-The easiest way to then draw something is to create a png-image with a maximum width of 32 pixels and a maximum height of 8 pixels and use the `mouth_display_png()` method of the enclosure object. just create a small black and white image with white meaning a dark pixel and black meaning an illuminated pixel.
+The easiest way to then draw something is to create a png-image with a maximum width of 32 pixels and a maximum height of 8 pixels and use the `mouth_display_png()` method of the enclosure object. just create a small black and white image with white meaning a dark pixel and black meaning an illuminated pixel. `mouth_display_png()` expect the first argument to be the image absolute path. optional arguments are threshold, invert, x, y, and refresh. 
 
 ```python
-        self.mouth_display_png('/path/to/image.png')
+        self.mouth_display_png('/path/to/image.png', threshold=70, invert=False, x=0, y=0, refresh=True)
 ```
 
 Example image: ![A note symbol](https://akeiexil.files.wordpress.com/2017/08/note1.png)
