@@ -33,15 +33,22 @@ With the the display service instance created to start display simply call the d
         self.display_service.display(['file:///path/to/my/pic.jpg'])
 ```
 
-or with a list of tracks
-
-the display method has an optional second argument to reset picture list instead of just queing, and a third argument to further process the user's utterance. Currently this can only be used to select backend (where you want to send the picture) 
+the display method has an optional argument to further process the user's utterance. Currently this can only be used to select backend (where you want to send the picture) 
 
 To use this feature the utterance received from the intent service must be passed on
 
 ```python
     def picture_display_handler(self, message):
-        self.display_service.display(PICLIST, message.data['utterance'])
+        self.display_service.display(PICLIST, utterance=message.data['utterance'])
+```
+
+## Adding pictures to queue
+
+It is possible to add pictures to a display without displaying them
+
+```python
+    def picture_collector_handler(self, message):
+        self.display_service.add_pictures(PICLIST, utterance=message.data['utterance'])
 ```
 
 ## Display Control Skill
