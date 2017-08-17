@@ -2,6 +2,7 @@
 Add the ability for simple commands to be issued without a trigger.  Initially just support "Stop" and "Pause", which would trigger generic signals which any Skill can catch.  Later consider a system for Skills adding their own single-word commands.
 
 **Discussion:**
+
 proposal:
 
 - add any number of hot words to config
@@ -15,9 +16,9 @@ proposal:
 - hot word can be treated as full utterance or not
 
 **Missing:**
-a WakeWordFactory should eventually be made
 
-snowboy support in core, it is not free so i don't know how to approach it, available in jarbas fork
+- WakeWordFactory should be made for several wake word engines
+- Snowboy support in core, it is not free so i don't know how to approach it, available in jarbas fork
 
 **Extra:**
 
