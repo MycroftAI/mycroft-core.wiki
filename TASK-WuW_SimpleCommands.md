@@ -2,7 +2,31 @@
 Add the ability for simple commands to be issued without a trigger.  Initially just support "Stop" and "Pause", which would trigger generic signals which any Skill can catch.  Later consider a system for Skills adding their own single-word commands.
 
 **Discussion:**
+proposal:
 
-**Feature Issue:** _Not started yet_
+- add any number of hot words to config
 
-**Team:** _None_
+- hot word can be any engine (snowboy/pocketsphinx)
+
+- hot word can trigger listening or not
+
+- hot word can play a sound or not
+
+- hot word can be treated as full utterance or not
+
+**Missing:**
+a WakeWordFactory should eventually be made
+
+snowboy support in core, it is not free so i don't know how to approach it, available in jarbas fork
+
+**Extra:**
+
+Wake word control skill - https://github.com/JarbasAI/JarbasAI/tree/patch-15/jarbas_skills/skill_hotword_control
+
+**Feature Issue:** Available
+
+https://github.com/MycroftAI/mycroft-core/pull/997
+
+youtube video demo: https://www.youtube.com/watch?v=GIkBh0VFmbc&feature=youtu.be
+
+**Team:** JarbasAI
