@@ -2,7 +2,7 @@ Using
 
 # Reference: old style intent registration
 
-This will use the skill-hello-world as reference:
+This article will use the skill-hello-world as reference:
 
 ```python
 class HelloWorldSkill(MycroftSkill):
