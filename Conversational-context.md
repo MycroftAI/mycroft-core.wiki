@@ -15,12 +15,12 @@ Consider the following intent handlers
     @intent_handler(IntentBuilder().require(PythonPerson).require(Length))
     def handle_length(self, message):
         python = message.data.get('PythonPerson')
-        self.speak('{} is {} cm tall'.format(python, length_dict[python])
+        self.speak('{} is {} cm tall'.format(python, length_dict[python]))
 
     @intent_handler(IntentBuilder().require(PythonPerson).require(WhereFrom))
     def handle_from(self, message):
         python = message.data.get('PythonPerson')
-        self.speak('{} is from {}'.format(python, from_dict[python])
+        self.speak('{} is from {}'.format(python, from_dict[python]))
 ```
 
 To interact with the above handlers the user would need to say
@@ -39,14 +39,14 @@ To get a more natural response the functions can be changed to let Mycroft know 
     def handle_length(self, message):
         # PythonPerson can be any of the Monty Python members
         python = message.data.get('PythonPerson') 
-        self.speak('{} is {} cm tall'.format(python, length_dict[python])
+        self.speak('{} is {} cm tall'.format(python, length_dict[python]))
         self.set_context('PythonPerson', python)
 
     @intent_handler(IntentBuilder().require(PythonPerson).require(WhereFrom))
     def handle_from(self, message):
         # PythonPerson can be any of the Monty Python members
         python = message.data.get('PythonPerson')
-        self.speak('He is from {}'.format(from_dict[python])
+        self.speak('He is from {}'.format(from_dict[python]))
         self.set_context('PythonPerson', python)
 ```
 
@@ -70,7 +70,7 @@ The context isn't limited by the keywords provided by the current skill. For exa
     def handle_from(self, message):
         # PythonPerson can be any of the Monty Python members
         python = message.data.get('PythonPerson')
-        self.speak('He is from {}'.format(from_dict[python])
+        self.speak('He is from {}'.format(from_dict[python]))
         self.set_context('PythonPerson', python)
         self.set_context('Location', from_dict[python])
 ```
