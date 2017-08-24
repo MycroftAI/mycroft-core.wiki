@@ -1,0 +1,1 @@
+make a base class to be overided by any enclosure implementation
