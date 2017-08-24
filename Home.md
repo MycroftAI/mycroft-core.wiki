@@ -43,7 +43,7 @@ API enhancements are roughly categorized here:
 * [Location parser](TASK-Location_Helpers)
 * [GPIO access and notifications](TASK-GPIO_Access)
 * [Timed callbacks](TASK-Time_Callbacks)
-* [Screen support](TASK-Screen_Support)
+* [Screen support](Screen-Display-Service)
 * [User arrive/depart notifications](TASK-Noftify_Presence)
 
 ###### Context and Conversations
