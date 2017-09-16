@@ -4,7 +4,7 @@
 - [[Converse]]
 - [[Conversational-context]]
 - [[Display-control]]
-- [[Fallback-skills]]
+- [[Fallback-skill]]
 - [[Intent-handler-decorators]]
 - [[Padatious]]
 - [[Skill tutorial]]
