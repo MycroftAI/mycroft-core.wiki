@@ -12,12 +12,12 @@ Context is added manually by the skill creator using either the `self.set_contex
 
 Consider the following intent handlers
 ```python
-    @intent_handler(IntentBuilder().require('PythonPerson').require(Length))
+    @intent_handler(IntentBuilder().require('PythonPerson').require('Length'))
     def handle_length(self, message):
         python = message.data.get('PythonPerson')
         self.speak('{} is {} cm tall'.format(python, length_dict[python]))
 
-    @intent_handler(IntentBuilder().require('PythonPerson').require(WhereFrom))
+    @intent_handler(IntentBuilder().require('PythonPerson').require('WhereFrom'))
     def handle_from(self, message):
         python = message.data.get('PythonPerson')
         self.speak('{} is from {}'.format(python, from_dict[python]))
@@ -35,14 +35,14 @@ Mycroft: He's from England
 To get a more natural response the functions can be changed to let Mycroft know which python we're talking about by using the `self.set_context()` method to give context
 
 ```python
-    @intent_handler(IntentBuilder().require('PythonPerson').require(Length))
+    @intent_handler(IntentBuilder().require('PythonPerson').require('Length'))
     def handle_length(self, message):
         # PythonPerson can be any of the Monty Python members
         python = message.data.get('PythonPerson') 
         self.speak('{} is {} cm tall'.format(python, length_dict[python]))
         self.set_context('PythonPerson', python)
 
-    @intent_handler(IntentBuilder().require('PythonPerson').require(WhereFrom))
+    @intent_handler(IntentBuilder().require('PythonPerson').require('WhereFrom'))
     def handle_from(self, message):
         # PythonPerson can be any of the Monty Python members
         python = message.data.get('PythonPerson')
