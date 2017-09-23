@@ -2,7 +2,7 @@
 
 There seems to be some confusion on how to add a new language to Mycroft-core, here is a step by step overview of what needs to be done
 
-# step 1 - find a STT engine that supports your language
+# step 1 - find an STT engine that supports your language
 
 list of languages supported by [google](https://stackoverflow.com/questions/14257598/what-are-language-codes-in-chromes-implementation-of-the-html5-speech-recogniti)
 
@@ -12,7 +12,7 @@ for Wit the recognition language is configured in the Wit.ai app settings
 
 if your language isn't supported add a new [STT engine](https://github.com/Uberi/speech_recognition/blob/master/reference/library-reference.rst) that supports it,
 
-another option is to use local PocketSphinx, this is not supported by Mycroft-core, a POC can be found [here](https://github.com/SoloVeniaASaludar/mycroft-core/tree/next/mycroft/client/lspeech)
+another option is to use PocketSphinx locally; this is not supported by Mycroft-core. A POC can be found [here](https://github.com/SoloVeniaASaludar/mycroft-core/tree/next/mycroft/client/lspeech)
 
 # step 2 - find a TTS engine that supports your language
 
@@ -58,8 +58,8 @@ which config you made them, optionally edit mycroft.conf to disable it:
 
 # step 4 - Translate missing pieces
 
-A guide to translate to a new language can be found [here](https://github.com/MycroftAI/mycroft-core/projects/2)
-Languages need parsing code to be implemented, this means translating spoken
+A guide on translating to a new language can be found [here](https://github.com/MycroftAI/mycroft-core/projects/2)
+Languages need a parsing code to be implemented, this means translating spoken
 numbers to digits and normalization
 
 example [pt-pt parsing PR](https://github.com/MycroftAI/mycroft-core/pull/1049)
@@ -70,15 +70,15 @@ finally, [individual skills](https://github.com/JarbasAI/JarbasAI/tree/patch-15/
 
 # step 5 - tweak core
 
-optionally add Language support [PR](https://github.com/MycroftAI/mycroft-core/pull/1111) to no load skills that don't support current language
+optionally add Language support [PR](https://github.com/MycroftAI/mycroft-core/pull/1111) to not load skills that don't support current language
 
 optionally hack the TTS/STT python files for [failsafes](https://github.com/JarbasAI/JarbasAI/blob/patch-15/mycroft/stt/__init__.py#L98) like pt-pt not supported but pt-br supported
 
 # step 6 - New Wake word
 
-Optionally add a new wake_word for your language, if use [Snowboy](https://www.youtube.com/watch?v=GIkBh0VFmbc) nothing special must be done
+Optionally add a new wake_word for your language; when using [Snowboy](https://www.youtube.com/watch?v=GIkBh0VFmbc) nothing special must be done
 
-if using Pocketsphinx you can try using phonemes from the english language or download a new model
+when using Pocketsphinx you can try to use phonemes from the english language or download a new model
 
 Pocketsphinx is the default subsystem used to recognize the wake-up word,
 default is English "Hi, Mycroft". You can add support for other languages.
