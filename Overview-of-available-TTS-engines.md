@@ -18,9 +18,9 @@ This is a Work in Progress to be extended with categories for available voices, 
     ? means should be installable but untested by me
 
 
-|:----------:|:---------:|:-----------:|:-------------------:|:-----:|:-----:|
-|   Engine   |  Mycroft  | Description | Supported Languages | links |  type |
-|:----------:|:---------:|:-----------:|:-------------------:|:-----:|:-----:|
+|----------|---------|-------------|---------------------|-------|-------|
+|  Engine  | Mycroft | Description | Supported Languages | links |  type |
+|----------|---------|-------------|---------------------|-------|-------|
 | Mimic |  S  | default mycroft TTS engine | english, spanish, french | [mimic](https://github.com/MycroftAI/mimic/) , [spanish](https://github.com/MycroftAI/mimic-spanish), [french](https://github.com/MycroftAI/mimic-french) |offline|
 | PyMimic |  ?  | python wrapper for mimic, faster compiling, easier to add more voices | english, spanish, french | [github](https://github.com/forslund/pymimic/), [PR](https://github.com/MycroftAI/mycroft-core/pull/439) |offline|
 | spdsay |  S  | Speech Dispatcher is a device independent layer for speech synthesis that provides a common easy to use interface | depends on underlying engine | [docs](https://devel.freebsoft.org/doc/speechd/speech-dispatcher.html) |offline|
@@ -47,9 +47,9 @@ Is is recommended you use Pymimic instead of Mimic, otherwise you will need to r
 
 Script to download all available english voices [here](https://github.com/JarbasAI/JarbasAI/blob/patch-15/scripts/get_all_voices.sh)
 
-|:-----:|:-------------:|:---------------:|:-----------:|
+|-------|---------------|-----------------|-------------|
 | voice | RAM footprint | intelligibility | naturalness |
-|:-----:|:-------------:|:---------------:|:-----------:|
+|-------|---------------|-----------------|-------------|
 | diphone | <1MB | good | very robotic |
 | HTS | < 10MB | better than diphone | better than diphone |
 | clustergen | ~100 MB | good although it may be irregular in corner cases | much better than the others |
