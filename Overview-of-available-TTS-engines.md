@@ -18,7 +18,7 @@ This is a Work in Progress to be extended with categories for available voices, 
     ? means should be installable but untested by me
 
 
-|----------|---------|-------------|---------------------|-------|-------|
+
 |  Engine  | Mycroft | Description | Supported Languages | links |  type |
 |----------|---------|-------------|---------------------|-------|-------|
 | Mimic |  S  | default mycroft TTS engine | english, spanish, french | [mimic](https://github.com/MycroftAI/mimic/) , [spanish](https://github.com/MycroftAI/mimic-spanish), [french](https://github.com/MycroftAI/mimic-french) |offline|
@@ -47,7 +47,7 @@ Is is recommended you use Pymimic instead of Mimic, otherwise you will need to r
 
 Script to download all available english voices [here](https://github.com/JarbasAI/JarbasAI/blob/patch-15/scripts/get_all_voices.sh)
 
-|-------|---------------|-----------------|-------------|
+
 | voice | RAM footprint | intelligibility | naturalness |
 |-------|---------------|-----------------|-------------|
 | diphone | <1MB | good | very robotic |
