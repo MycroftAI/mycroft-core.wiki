@@ -62,7 +62,7 @@ These hasn't been extensively tested on the Mark-1 yet.
 
 ## Pulse audio features
 
-the audio service hooks into the pulse audio controls and can mute playback of sound streams beyond mycroft's control. This is currently deactivated by default but can be enabled by changing the configuration
+the audio service hooks into the pulse audio controls and can mute playback of sound streams beyond mycroft's control. This is currently deactivated by default but can be enabled by changing the mycroft.conf configuration found in mycroft/configuration/mycroft.conf
 
 ```json
   "play_wav_cmdline": "paplay %1 --stream-name=mycroft-voice",
