@@ -161,7 +161,7 @@ New York City
 San Francisco
 ```
 
-The problem is, now anything that is not specifically a mix of New York City, Sand Francisco, or something on Georgia Street won't match. Instead, we can specify an unknown word with `:0`. This would would be written as:
+The problem is, now anything that is not specifically a mix of New York City, San Francisco, or something on Georgia Street won't match. Instead, we can specify an unknown word with `:0`. This would would be written as:
 
 ```
 :0 :0 City
