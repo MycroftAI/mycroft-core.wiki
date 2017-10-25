@@ -1,4 +1,4 @@
-Padatious is the example based intent parser which exists as a compliment to Adapt.
+Padatious is the example based ML intent parser which exists as a compliment to Adapt.
 
 
 ## Creating intents
