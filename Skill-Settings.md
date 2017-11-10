@@ -6,7 +6,7 @@ Since the skill settings inherits from a python dict, you can interface with it 
 ```python
 print self.settings.get('meaning of life') # outputs None... oh.. :(
 self.settings['meaning of life'] = 42
-print self.settings['meaning of life'] # outputs 42! yay
+print self.settings.get('meaning of life') # outputs 42! yay
 ```
 # Extended Features
 
