@@ -2,7 +2,7 @@
 The skill settings feature on mycroft-core allows the skill developers to upload different settings to be configured in home.mycroft.ai.
 
 ### How to use
-For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. The settingsmeta.json requires a specific structure that needs to be followed. Below is an example of the structure from the pianobar-skill. 
+For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. The settingsmeta.json requires a specific structure that needs to be followed. Below is an example of the structure from the pianobar-skill. Check out the [repo](https://github.com/ethanaward/pianobar-skill) for more info.
 
 ```json
 {
