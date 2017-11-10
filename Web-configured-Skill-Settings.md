@@ -1,4 +1,4 @@
-### What are skill settings?
+### What are web configured skill settings?
 The skill settings feature on mycroft-core allows the skill developers to upload different settings to be configured in home.mycroft.ai.
 
 ### How to use
