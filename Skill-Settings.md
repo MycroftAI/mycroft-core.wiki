@@ -1,8 +1,25 @@
-### What are web configured skill settings?
+# What are skill settings?
+Skill settings is a simple extension of the python dict that enables local storage of settings and can be accessed from the MycroftSkill class. Additionally it can interact with a backend system to provide a GUI interface for skills configuration, described by meta-data described in an optional 'settingsmeta.json' file.
+
+# How to use skill settings
+Since the skill settings inherits from a python dict, you can interface with it like any other python dictionary.
+```python
+self.settings['meaning of life'] = 42
+print self.settings['meaning of life'] # outputs 42
+```
+# Extended Features
+
+## settings.json
+settings.json is a file that get's created in the root skill directory, when a skill uses the skill settings features. When a skill get's shutsdown (usually when restarting a service, or reloading a skill), it will create a settings.json file in the skill root directory and store the dictionary data there. Additionally when a skill loads, it reads the settings.json file and loads the settings into the skill. 
+
+## settingsmeta.json (Web Configurable)
 The skill settings feature on mycroft-core allows the skill developers to upload different settings to be configured in home.mycroft.ai.
 
-### How to use
-For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. The settingsmeta.json requires a specific structure that needs to be followed. Below is an example of the structure from the pianobar-skill. Check out the [repo](https://github.com/ethanaward/pianobar-skill) for more info.
+### How to use the web configuation
+For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. mycroft-core will also automatically create a settings.json that will store all of you skill settings. 
+
+
+The settingsmeta.json requires a specific structure that needs to be followed. Below is an example of the structure from the pianobar-skill. Check out the [repo](https://github.com/ethanaward/pianobar-skill) for more info. It has pretty good examples on how you would use the web configs.
 
 ```json
 {
