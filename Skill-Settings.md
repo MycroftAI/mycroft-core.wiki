@@ -16,7 +16,7 @@ settings.json is a file that get's created in the root skill directory, when a s
 The skill settings feature on mycroft-core allows the skill developers to upload different settings to be configured in home.mycroft.ai.
 
 ### How to use the web configuation
-For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. mycroft-core will also automatically create a settings.json that will store all of you skill settings. 
+For skill developers to use this feature they need to have a settingsmeta.json file in the root directory of the skill. mycroft-core will also automatically sync the settings.json with the settings you allow users to configure on home.mycroft.ai. 
 
 
 The settingsmeta.json requires a specific structure that needs to be followed. Below is an example of the structure from the pianobar-skill. Check out the [repo](https://github.com/ethanaward/pianobar-skill) for more info. It has pretty good examples on how you would use the web configs.
