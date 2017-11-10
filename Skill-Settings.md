@@ -4,8 +4,9 @@ Skill settings is a simple extension of the python dict that enables local stora
 # How to use skill settings
 Since the skill settings inherits from a python dict, you can interface with it like any other python dictionary.
 ```python
-self.settings['meaning of life'] = None
-print self.settings['meaning of life'] # outputs None... :(
+print self.settings.get('meaning of life') # outputs None... oh.. :(
+self.settings['meaning of life'] = 42
+print self.settings['meaning of life'] # outputs 42! yay
 ```
 # Extended Features
 
