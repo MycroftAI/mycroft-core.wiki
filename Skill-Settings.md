@@ -86,8 +86,3 @@ Type of this field.  Supported types are:
 
 #### sections > fields > field > placeholder (String)
 (Optional) Placeholder text to show before data is entered in the field (or possibly as a tooltip) 
-
-#### sections > fields > field > options (String)
-(Only for type=’option’) List of valid options to be presented to the user, semicolon separator.  
-In one of these formats:   “value 1; value 2; value 3...”  (sCSV)
-			     “Label, plus some stuff 1|value1; Label 2|Value 2; Value 3, …”
