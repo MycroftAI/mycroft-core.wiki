@@ -1,3 +1,5 @@
+<h2>Please note that all <a href="https://mycroft.ai/documentation/">Mycroft Documentation has now moved here</a>.</h2>
+
 # Mycroft commands from Android or other RTP streams
 
 If you are interested in control mycroft from an Android or any other device able to stream RTP audio, following steps could be useful.
