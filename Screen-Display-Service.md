@@ -2,6 +2,8 @@
 
 Proof of Concept : https://github.com/MycroftAI/mycroft-core/issues/995
 
+<h2>Please note that all <a href="https://mycroft.ai/documentation/">Mycroft Documentation has now moved here</a>.</h2>
+
 # Using the Display service
 
 The display service handles display and queueing of pictures. 
