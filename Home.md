@@ -1,5 +1,7 @@
 <h1><img src="https://mycroft.ai/wp-content/uploads/2017/06/Mycroft_Mattermost.png" alt="mycroft-core logo" height="50" align='center'> Project Wiki</h1>
 
+<h2>Please note that all <a href="https://mycroft.ai/documentation/">Mycroft Documentation has now moved here</a>.</h2>
+
 This wiki is for coordinating work on the core Mycroft framework.  Here you will find info on specific features and enhancements that would benefit the system as well as the history of the project.
 
 Note that this focuses on _mycroft-core_.  This might include references to specific related technologies, but only to the extent that is necessary to connect them to the core.  For example, this wouldn't be the place to discuss adding SSML support to Mimic, but general caching of Text to Speech audio would be appropriate.
