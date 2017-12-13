@@ -1,8 +1,3 @@
-Ciao, Hello.
-This is my first step on allowing an interaction in Italian with Mycroft.
-It is a first step based on the Spanish localization.
-Let's start the job.
-Any help is welcome.
+<h2>Please note that all <a href="https://mycroft.ai/documentation/">Mycroft Documentation has now moved here</a>.</h2>
 
-
-https://sourceforge.net/projects/mycroft-italiano/files/latest/download?source=files
+<a href="https://mycroft.ai/documentation/language-support/italian/">Information on Mycroft in Italian can be found here.</a>
